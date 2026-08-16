@@ -219,6 +219,6 @@ This project is released under the MIT License.
 
 ## Author
 
-Kunal Sharma
+Atish Sharma
 
 Department of Computer Science and Engineering
